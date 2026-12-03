@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Overview</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 25px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        /* Header Section */
+
+        .header {
+            background-color: #d9f3f5;
+            padding: 15px 25px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header h1 {
+            color: #164e63;
+            font-size: 30px;
+            margin: 0;
+        }
+
+        .header p {
+            color: #475569;
+            font-size: 17px;
+            margin-bottom: 0;
+        }
+
+        .year {
+            background-color: white;
+            color: #164e63;
+            padding: 7px 12px;
+            border-radius: 6px;
+        }
+
+        /* KPI Cards Section */
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .kpi-card {
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #f1f8ff;
+            border-top: 5px solid #3182ce;
+        }
+
+        .card-top h2 {
+            color: #334155;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .badge {
+            background-color: white;
+            color: #2563eb;
+            padding: 4px 8px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .value {
+            color: #2563eb;
+            font-size: 36px;
+            font-weight: bold;
+            margin: 15px 0 8px;
+        }
+
+        .note {
+            color: #64748b;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* Different Card Colours */
+
+        .kpi-card:nth-child(1) {
+            background-color: #eaf4ff;
+            border-top-color: #3182ce;
+        }
+
+        .kpi-card:nth-child(2) {
+            background-color: #e9f9ef;
+            border-top-color: #27ae60;
+        }
+
+        .kpi-card:nth-child(2) .value {
+            color: #219653;
+        }
+
+        .kpi-card:nth-child(3) {
+            background-color: #fff3e6;
+            border-top-color: #e67e22;
+        }
+
+        .kpi-card:nth-child(3) .value {
+            color: #e67e22;
+        }
+
+        .kpi-card:nth-child(4) {
+            background-color: #f5edff;
+            border-top-color: #8e44ad;
+        }
+
+        .kpi-card:nth-child(4) .value {
+            color: #8e44ad;
+        }
+
+        /* For Smaller Screens */
+
+        @media (max-width: 800px) {
+            .kpi-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .kpi-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <div>
+                <h1>Student Overview</h1>
+                <p>Skill Development Dashboard</p>
+            </div>
+
+            <span class="year">AY 2026-27</span>
+
+        </div>
+
+        <div class="kpi-grid">
+
+            <section class="kpi-card">
+
+                <div class="card-top">
+                    <h2>Total Students</h2>
+                    <span class="badge">Active</span>
+                </div>
+
+                <p class="value">1,250</p>
+                <p class="note">All departments</p>
+
+            </section>
+
+            <section class="kpi-card">
+
+                <div class="card-top">
+                    <h2>Attendance</h2>
+                    <span class="badge">Today</span>
+                </div>
+
+                <p class="value">92%</p>
+                <p class="note">Present Today</p>
+
+            </section>
+
+            <section class="kpi-card">
+
+                <div class="card-top">
+                    <h2>Certifications</h2>
+                    <span class="badge">Verified</span>
+                </div>
+
+                <p class="value">860</p>
+                <p class="note">Completed</p>
+
+            </section>
+
+            <section class="kpi-card">
+
+                <div class="card-top">
+                    <h2>Placements</h2>
+                    <span class="badge">Placed</span>
+                </div>
+
+                <p class="value">320</p>
+                <p class="note">Students Placed</p>
+
+            </section>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

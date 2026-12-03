@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="University Student Activity Management Portal">
+
+    <title>Student Activity Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+        <h1>Student Activity Portal</h1>
+
+        <p>Explore. Participate. Connect.</p>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav aria-label="Main navigation">
+
+        <a href="#home">Home</a>
+
+        <a href="#events">Events</a>
+
+        <a href="#activities">Activities</a>
+
+        <a href="#register">Register</a>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home">
+
+            <h2>Welcome to Our University</h2>
+
+            <p>
+                Discover exciting events, participate in activities
+                and connect with students across the university.
+            </p>
+
+        </section>
+
+
+        <!-- EVENTS SECTION -->
+        <section id="events">
+
+            <h2>Upcoming Events</h2>
+
+            <article class="event-card">
+
+                <h3>Technical Fest 2026</h3>
+
+                <p>
+                    Participate in coding competitions,
+                    technical quizzes and project exhibitions.
+                </p>
+
+                <p><strong>Date:</strong> December 10, 2026</p>
+
+            </article>
+
+
+            <article class="event-card">
+
+                <h3>Cultural Fest 2026</h3>
+
+                <p>
+                    Enjoy music, dance, drama and cultural performances.
+                </p>
+
+                <p><strong>Date:</strong> December 15, 2026</p>
+
+            </article>
+
+
+            <article class="event-card">
+
+                <h3>Sports Meet 2026</h3>
+
+                <p>
+                    Participate in cricket, football,
+                    badminton and other sports.
+                </p>
+
+                <p><strong>Date:</strong> December 20, 2026</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- ACTIVITIES SECTION -->
+        <section id="activities">
+
+            <h2>University Activities</h2>
+
+            <ul>
+                <li>Technical Workshops</li>
+                <li>Hackathons</li>
+                <li>Sports Competitions</li>
+                <li>Cultural Programs</li>
+                <li>Student Clubs</li>
+            </ul>
+
+        </section>
+
+
+        <!-- ASIDE -->
+        <aside>
+
+            <h2>Important Announcement</h2>
+
+            <p>
+                Student event registration is now open.
+                Register before the respective event dates.
+            </p>
+
+        </aside>
+
+
+        <!-- REGISTRATION FORM -->
+        <section id="register">
+
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <!-- NAME -->
+                <label for="name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <!-- EMAIL -->
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <!-- ROLL NUMBER -->
+                <label for="roll">Roll Number</label>
+
+                <input
+                    type="text"
+                    id="roll"
+                    name="roll"
+                    placeholder="Enter your roll number"
+                    required
+                >
+
+
+                <!-- COURSE DROPDOWN -->
+                <label for="course">Select Course</label>
+
+                <select id="course" name="course" required>
+
+                    <option value="">Choose your course</option>
+
+                    <option value="cse">Computer Science</option>
+
+                    <option value="ece">Electronics</option>
+
+                    <option value="eee">Electrical Engineering</option>
+
+                    <option value="mech">Mechanical Engineering</option>
+
+                </select>
+
+
+                <!-- YEAR RADIO BUTTONS -->
+                <fieldset>
+
+                    <legend>Year of Study</legend>
+
+                    <input
+                        type="radio"
+                        id="first"
+                        name="year"
+                        value="first"
+                        required
+                    >
+
+                    <label for="first">First Year</label>
+
+
+                    <input
+                        type="radio"
+                        id="second"
+                        name="year"
+                        value="second"
+                    >
+
+                    <label for="second">Second Year</label>
+
+
+                    <input
+                        type="radio"
+                        id="third"
+                        name="year"
+                        value="third"
+                    >
+
+                    <label for="third">Third Year</label>
+
+
+                    <input
+                        type="radio"
+                        id="fourth"
+                        name="year"
+                        value="fourth"
+                    >
+
+                    <label for="fourth">Fourth Year</label>
+
+                </fieldset>
+
+
+                <!-- EVENT CHECKBOXES -->
+                <fieldset>
+
+                    <legend>Select Interested Events</legend>
+
+                    <input
+                        type="checkbox"
+                        id="technical"
+                        name="events"
+                        value="technical"
+                    >
+
+                    <label for="technical">Technical Events</label>
+
+
+                    <input
+                        type="checkbox"
+                        id="cultural"
+                        name="events"
+                        value="cultural"
+                    >
+
+                    <label for="cultural">Cultural Events</label>
+
+
+                    <input
+                        type="checkbox"
+                        id="sports"
+                        name="events"
+                        value="sports"
+                    >
+
+                    <label for="sports">Sports Events</label>
+
+                </fieldset>
+
+
+                <!-- TEXTAREA -->
+                <label for="message">Why do you want to participate?</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                ></textarea>
+
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit">Register Now</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>&copy; 2026 University Student Activity Portal</p>
+
+        <p>Contact: university@example.com</p>
+
+    </footer>
+
+</body>
+
+</html>

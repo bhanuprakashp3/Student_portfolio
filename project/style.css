@@ -1,0 +1,224 @@
+
+/* GENERAL RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* BODY */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 5px;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background-color: #1e293b;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+
+/* SECTIONS */
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+
+/* EVENTS */
+
+.event-card {
+    border: 1px solid #cbd5e1;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.event-card h3 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+
+/* ACTIVITIES */
+
+ul {
+    padding-left: 25px;
+}
+
+
+/* ASIDE */
+
+aside {
+    background-color: #dbeafe;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 5px solid #2563eb;
+    border-radius: 5px;
+}
+
+
+/* FORM */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+
+/* FIELDSETS */
+
+fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 5px;
+}
+
+
+/* RADIO AND CHECKBOX */
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+
+/* FOCUS ACCESSIBILITY */
+
+input:focus,
+select:focus,
+textarea:focus,
+a:focus,
+button:focus {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+
+/* BUTTON */
+
+button {
+    background-color: #12345a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+}
